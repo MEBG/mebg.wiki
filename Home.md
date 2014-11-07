@@ -1,10 +1,10 @@
-## MEBG SMS # 514 700 2210
----
 # What it is:
 
 The MEBG sms app lets coop members confirm the current schedule and see if the shop is open, via text messages.
 
 # How to use it:
+
+By sending text messages to **(514) 700-2210**
 
 Anyone can send:
 * `status` (or `st`) to check if the coop is open right now.
