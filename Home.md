@@ -18,4 +18,4 @@ Volunteers can update the system by sending:
 * `add <day-of-week>` (w/optional multiple days-of-week) to sign up for a recurring shift that day
 * `remove <day-of-week>` (again, optional multiple) to drop recurring weekly shift
 
-You can see historical shift distribution [here](http://btbuildem.org/mebg/web/punchcard.html).
+You can see historical shift distribution [here](http://btbuildem.ca/mebg/web/punchcard.html).
