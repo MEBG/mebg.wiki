@@ -7,7 +7,7 @@ The MEBG sms app lets coop members confirm the current schedule and see if the s
 By sending text messages to **(514) 700-2210**
 
 Anyone can send:
-* `status` (or `st`) to check if the coop is open right now.
+* `status` (or `s`) to check if the coop is open right now.
 * `hours` (or `h`) to see our weekly schedule.
 
 ## Volunteers
